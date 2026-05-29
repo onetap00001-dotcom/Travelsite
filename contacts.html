@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — TravelTime</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="site-header"><div class="header-inner"><a class="logo" href="index.html"><span class="logo-mark">T</span> TravelTime</a><nav class="nav"><a href="index.html">Главная</a><a href="news.html">Новости</a><a href="cards.html">Туры</a><a href="gallery.html">Галерея</a><a href="booking.html">Бронирование</a><a class="active" href="contacts.html">Контакты</a><a href="about.html">О компании</a></nav><button class="burger" type="button" onclick="toggleMenu()" aria-label="Открыть меню">☰</button></div></header>
+        <main class="section">
+            <div class="section-title">
+                <span class="eyebrow">Связь</span>
+                <h1 style="color: var(--primary-dark); font-size: clamp(2rem, 4vw, 3.4rem);">Контакты</h1>
+                <p>Напишите нам, позвоните или приезжайте в офис. На странице есть карта и определение геолокации пользователя.</p>
+            </div>
+            <div class="contact-grid">
+                <aside class="panel">
+                    <h2>Офис TravelTime</h2>
+                    <ul class="contact-list" style="margin-top: 18px;">
+                        <li><strong>Адрес:</strong> Москва, ул. Тверская, 10</li>
+                        <li><strong>Телефон:</strong> +7 (495) 123-45-67</li>
+                        <li><strong>Email:</strong> hello@traveltime.ru</li>
+                        <li><strong>График:</strong> Пн-Пт, 10:00-19:00</li>
+                    </ul>
+                    <button class="btn" type="button" onclick="getLocation()" style="margin-top: 18px;">Определить мое местоположение</button>
+                    <div class="location-output" id="locationOutput">Координаты появятся здесь после разрешения браузера.</div>
+                </aside>
+                <div class="map">
+                    <iframe title="Карта офиса TravelTime" src="https://www.openstreetmap.org/export/embed.html?bbox=37.5995%2C55.7550%2C37.6205%2C55.7635&layer=mapnik&marker=55.7592%2C37.6100"></iframe>
+                </div>
+            </div>
+        </main>
+        <footer class="site-footer"><div class="footer-inner"><p>© 2026 TravelTime.</p><div class="footer-links"><a href="cards.html">Туры</a><a href="booking.html">Бронирование</a></div></div></footer>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

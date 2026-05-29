@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости — TravelTime</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="site-header"><div class="header-inner"><a class="logo" href="index.html"><span class="logo-mark">T</span> TravelTime</a><nav class="nav"><a href="index.html">Главная</a><a class="active" href="news.html">Новости</a><a href="cards.html">Туры</a><a href="gallery.html">Галерея</a><a href="booking.html">Бронирование</a><a href="contacts.html">Контакты</a><a href="about.html">О компании</a></nav><button class="burger" type="button" onclick="toggleMenu()" aria-label="Открыть меню">☰</button></div></header>
+        <main class="section">
+            <div class="section-title">
+                <span class="eyebrow">TravelTime журнал</span>
+                <h1 style="color: var(--primary-dark); font-size: clamp(2rem, 4vw, 3.4rem);">Новости туризма</h1>
+                <p>Актуальные идеи для поездок, сезонные подсказки и события популярных направлений.</p>
+            </div>
+            <div class="news-grid">
+                <article class="news-card"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Италия"><div class="card-body"><span class="meta">15 мая 2026</span><h3>Италия открывает летний сезон</h3><p>Города готовят фестивали, музейные ночи и новые гастрономические маршруты.</p><button class="btn" onclick="openModal(1)">Подробнее</button></div></article>
+                <article class="news-card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Пляж"><div class="card-body"><span class="meta">12 мая 2026</span><h3>Лучшие пляжи для семей</h3><p>Собрали направления с мягким входом в воду, отелями рядом и спокойной инфраструктурой.</p><button class="btn" onclick="openModal(2)">Подробнее</button></div></article>
+                <article class="news-card"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=85" alt="Индия"><div class="card-body"><span class="meta">9 мая 2026</span><h3>Экскурсионные туры набирают спрос</h3><p>Путешественники чаще выбирают маршруты с историей, локальной кухней и прогулками.</p><button class="btn" onclick="openModal(3)">Подробнее</button></div></article>
+                <article class="news-card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Горы"><div class="card-body"><span class="meta">6 мая 2026</span><h3>Горные маршруты на июль</h3><p>Альпы, Кавказ и Тянь-Шань предлагают треккинги разной сложности.</p><button class="btn" onclick="openModal(4)">Подробнее</button></div></article>
+                <article class="news-card"><img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=900&q=85" alt="Лондон"><div class="card-body"><span class="meta">3 мая 2026</span><h3>Городские уикенды возвращаются</h3><p>Короткие поездки на 3-4 дня снова популярны у туристов с плотным графиком.</p><button class="btn" onclick="openModal(5)">Подробнее</button></div></article>
+                <article class="news-card"><img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=85" alt="Путешественники"><div class="card-body"><span class="meta">1 мая 2026</span><h3>Как подготовиться к туру</h3><p>Чек-лист документов, страховки, связи и вещей, которые стоит проверить заранее.</p><button class="btn" onclick="openModal(6)">Подробнее</button></div></article>
+            </div>
+        </main>
+        <footer class="site-footer"><div class="footer-inner"><p>© 2026 TravelTime.</p><div class="footer-links"><a href="contacts.html">Контакты</a><a href="booking.html">Бронирование</a></div></div></footer>
+    </div>
+
+    <div class="modal" id="modal1"><div class="modal-content"><button class="close" onclick="closeModal(1)">×</button><h2>Италия открывает летний сезон</h2><p>В летнюю программу входят городские фестивали, вечерние экскурсии, дегустации и обновленные маршруты по малым городам. TravelTime рекомендует бронировать поездки заранее: самые удобные даты быстро разбирают семьи и пары.</p></div></div>
+    <div class="modal" id="modal2"><div class="modal-content"><button class="close" onclick="closeModal(2)">×</button><h2>Лучшие пляжи для семей</h2><p>Для отдыха с детьми особенно важны короткий трансфер, чистая береговая линия, медицинская инфраструктура и спокойное море. В подборку вошли курорты Греции, Турции, ОАЭ и Испании.</p></div></div>
+    <div class="modal" id="modal3"><div class="modal-content"><button class="close" onclick="closeModal(3)">×</button><h2>Экскурсионные туры набирают спрос</h2><p>Туристы все чаще совмещают отдых с культурной программой: прогулками по историческим кварталам, локальными рынками, мастер-классами и гастрономическими остановками.</p></div></div>
+    <div class="modal" id="modal4"><div class="modal-content"><button class="close" onclick="closeModal(4)">×</button><h2>Горные маршруты на июль</h2><p>Горные направления подходят и новичкам, и опытным путешественникам. Мы рекомендуем выбирать маршрут по высоте, погоде, физической подготовке и доступности сопровождения.</p></div></div>
+    <div class="modal" id="modal5"><div class="modal-content"><button class="close" onclick="closeModal(5)">×</button><h2>Городские уикенды возвращаются</h2><p>Короткие поездки удобны для перезагрузки без длинного отпуска. Популярны маршруты с прямыми рейсами, компактной программой и отелями рядом с центром.</p></div></div>
+    <div class="modal" id="modal6"><div class="modal-content"><button class="close" onclick="closeModal(6)">×</button><h2>Как подготовиться к туру</h2><p>Проверьте срок действия паспорта, страховку, требования к въезду, билеты, ваучеры, банковские карты и мобильную связь. Храните копии документов отдельно от оригиналов.</p></div></div>
+    <script src="js/script.js"></script>
+</body>
+</html>

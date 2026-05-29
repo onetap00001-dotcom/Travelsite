@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — TravelTime</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="site-header"><div class="header-inner"><a class="logo" href="index.html"><span class="logo-mark">T</span> TravelTime</a><nav class="nav"><a href="index.html">Главная</a><a href="news.html">Новости</a><a href="cards.html">Туры</a><a class="active" href="gallery.html">Галерея</a><a href="booking.html">Бронирование</a><a href="contacts.html">Контакты</a><a href="about.html">О компании</a></nav><button class="burger" type="button" onclick="toggleMenu()" aria-label="Открыть меню">☰</button></div></header>
+        <main class="section">
+            <div class="section-title">
+                <span class="eyebrow">Фото</span>
+                <h1 style="color: var(--primary-dark); font-size: clamp(2rem, 4vw, 3.4rem);">Галерея путешествий</h1>
+                <p>Нажмите на фотографию, чтобы открыть ее в модальном просмотре. Hover-эффекты и lightbox реализованы в общем JS.</p>
+            </div>
+            <div class="gallery">
+                <button class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1300&q=85', 'Дорога к новым маршрутам')"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Дорога"><span class="gallery-caption">Дорога к новым маршрутам</span></button>
+                <button class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1300&q=85', 'Теплое море')"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Море"><span class="gallery-caption">Теплое море</span></button>
+                <button class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1300&q=85', 'Горные маршруты')"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Горы"><span class="gallery-caption">Горные маршруты</span></button>
+                <button class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1300&q=85', 'Венецианские каналы')"><img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=85" alt="Венеция"><span class="gallery-caption">Венецианские каналы</span></button>
+                <button class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1300&q=85', 'Токио вечером')"><img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=900&q=85" alt="Токио"><span class="gallery-caption">Токио вечером</span></button>
+                <button class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1300&q=85', 'Город и пустыня')"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=900&q=85" alt="Дубай"><span class="gallery-caption">Город и пустыня</span></button>
+            </div>
+        </main>
+        <footer class="site-footer"><div class="footer-inner"><p>© 2026 TravelTime.</p><div class="footer-links"><a href="contacts.html">Контакты</a><a href="booking.html">Бронирование</a></div></div></footer>
+    </div>
+    <div class="modal" id="modalGallery"><div class="modal-content"><button class="close" onclick="closeModal('Gallery')">×</button><h2 id="lightboxTitle">Фото</h2><img class="lightbox-img" id="lightboxImage" src="" alt=""></div></div>
+    <script src="js/script.js"></script>
+</body>
+</html>
